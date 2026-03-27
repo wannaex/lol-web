@@ -1,0 +1,125 @@
+.header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1px 30px;
+    width: 100%;
+    background-color: #111111;
+    color: #fff;
+}
+
+.header-left{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.header-left-img{
+    margin-right: 10px;
+}
+
+.riot-icon{
+    margin-right: 5px;
+}
+
+.riot-icon:hover{
+    content: url("./img/riot_game_hover.jpg");
+}
+
+.header-left-lst{
+    display: flex;
+    align-items: center;
+}
+
+.header-list{
+    list-style: none;
+    display: flex;
+}
+
+.header-list-item{
+    padding: 10px 10px;
+    font-weight: 600;
+}
+
+.header-list-item:hover{
+    cursor: pointer;
+    color: #c89b3c;
+    background-color: #2b2b2b;
+    border-radius: 10px;
+}
+
+.header-right{
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+
+.header-search{
+    color: #fff;
+    padding: 10px 10px;
+    border-radius: 15px;
+    background-color: #2b2b2b;
+}
+
+.header-globe{
+    color: #fff;
+}
+
+.header-play{
+    padding: 10px 10px;
+    color: #111111;
+    background-color: #0bc4e2;
+    text-decoration: none;
+    border-radius: 15px;
+    font-weight: 600;
+}
+
+.body{
+    position: relative;
+    width: 100%;
+    height: calc(100vh - 80px);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    background-image: 
+        linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+        url('./img/Zed_68.jpg');
+    background-size: cover;
+    background-position: center;
+}
+
+.body-name{
+    margin-top: 90px;
+}
+
+.lmht-jpg{
+    width: 450px;
+    height: auto;
+}
+
+.body-content{
+    color: #fff;
+    margin-top: 75px;
+    text-align: center;
+    line-height: 1.6rem;
+    font-style: italic;
+}
+
+.body-btn{
+    margin-top: 60px;
+    padding: 20px 30px;
+    color: rgba(10, 20, 40, 1);
+    background-color: rgba(200, 170, 110, 1);
+    font-weight: bold;
+    font-size: 15px;
+    outline: 1px solid #111;
+    outline-offset: -4px;
+}
+
+.body-btn:hover{
+    background-color: transparent;
+    color: #c89b3c;
+    border: 2px solid #c89b3c;
+    outline: none;
+}
